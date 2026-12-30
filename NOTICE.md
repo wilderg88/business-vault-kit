@@ -25,3 +25,7 @@ The way the system works is Jared's: one memory (the vault), a short boot file o
 | (none) | My Business Vault folders 00 to 07 with index notes, Settled-Facts.md, Active Priorities.md, FAQ.md, Jobs.md, Job template.md, two example Jobs | New, built from the formats in Jared's build file (folder index, Active Priorities, Job note and worked example). Example data is made up. |
 | (none) | My Business Vault/.obsidian/app.json | Turns on "Automatically update internal links", as Jared's build file does. |
 | .gitignore | (left out) | Not needed for a folder kit. |
+
+## Changes on 2026-12-30
+
+SETUP.md no longer interviews the owner. The questions moved to the new Job note "Ask me the questions" and start only when the owner says so.

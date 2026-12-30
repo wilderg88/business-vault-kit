@@ -11,6 +11,7 @@ Reference material and the Job notes. A Job note is one note per recurring task:
 
 ## Notes in this folder
 - [[Jobs]]: the list of Job notes
+- [[Ask me the questions]]: the questions about me and my business, for later
 - [[Job template]]: blank template for a new Job
 - [[Answer a repeated customer or vendor question]]: example Job
 - [[Turn a long video or interview into Shorts]]: example Job
