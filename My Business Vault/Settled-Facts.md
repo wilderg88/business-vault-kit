@@ -11,9 +11,9 @@ My official answers. When a customer, vendor or the AI needs one of these, this 
 
 | Topic | Answer | Since | Notes |
 |---|---|---|---|
-| Business hours | [FILL IN] | [date] | |
-| Prices | [FILL IN: main prices or where the price list lives] | [date] | |
-| Payment methods | [FILL IN] | [date] | |
-| Refunds and cancellations | [FILL IN] | [date] | |
-| Weather or cancellation policy | [FILL IN] | [date] | |
-| How to contact me | [FILL IN: public email, phone or Instagram, never passwords] | [date] | |
+| Business hours | (not told yet) | | |
+| Prices | (not told yet) | | |
+| Payment methods | (not told yet) | | |
+| Refunds and cancellations | (not told yet) | | |
+| Weather or cancellation policy | (not told yet) | | |
+| How to contact me | (not told yet) | | |

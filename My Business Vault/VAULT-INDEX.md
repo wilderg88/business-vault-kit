@@ -9,29 +9,28 @@ Read this file at the start of every conversation. It has two jobs: **who I am a
 
 (Based on the AI Memory Vault by Jared Rhodenizer, github.com/jaredrhod/ai-memory-vault, CC BY-SA 4.0.)
 
-(**AI:** if any [FILL IN: ...] markers remain, this vault isn't set up yet. Offer to interview the owner, one topic at a time, in plain words. Explain in one line why each section helps, make clear the personal sections are optional, and never press. Write their answers in the first person, as if they wrote it, delete sections they skip, and delete this block and every other note in brackets when done.)
+(**AI:** "(not told yet)" is a normal gap. Work around it, or ask for that one fact when a task needs it. The full set of questions is the Job note [[Ask me the questions]]; it starts only when I say so.)
 
 ---
 
 ## Vault location
 
-This vault lives at `[FILL IN: full path to the My Business Vault folder]`. This line is the single source of truth for the path. The same path is written in AGENTS.md and in Claude's MEMORY.md pointer; if the vault moves, update all of them in the same pass. If you use the Claude desktop app or another AI, point it at this folder and tell it "my vault is here".
+This vault lives at `not set yet`. This line is the single source of truth for the path. The same path is written in AGENTS.md and in Claude's MEMORY.md pointer; if the vault moves, update all of them in the same pass. If you use the Claude desktop app or another AI, point it at this folder and tell it "my vault is here".
 
 ---
 
 ## Who I Am
 
-[FILL IN: your name, your business, what you sell or do, where you're based if you want to share it. First person, a few lines.]
+(not told yet)
 
 ## My Business
 
-[FILL IN: business name, what it does, who the customers are, how they find you (Instagram, website, word of mouth), and the tools you already use (email, Instagram, booking or payment apps).]
-- **Status:** [FILL IN: e.g. open and growing]
+(not told yet)
+- **Status:** (not told yet)
 
 ## Key People
 
-[FILL IN: one line per important person: partners, staff, family who help, key vendors or venues.]
-- **[[Name]]**: [FILL IN: who they are to the business]
+(not told yet)
 
 ## Vault Structure
 
@@ -59,13 +58,13 @@ My official answers (hours, prices, policies, how things work) live in [[Settled
 (Optional sections. Skip or delete any of them; the system loses nothing.)
 
 ## How I Work
-[FILL IN: bullets, first person: how you like to run things, what you care about most.]
+(not told yet)
 
 ## Daily Routine
-[FILL IN: bullets: when you work, busy days, when markets or events happen.]
+(not told yet)
 
 ## What I Want
-[FILL IN: what you're building toward this year. The assistant can only weigh choices the way you would if it knows this.]
+(not told yet)
 
 ## How I Like to Work with the AI
 
@@ -130,7 +129,6 @@ When I say something is done or ask to archive a note: set `status: archived`, m
 
 - **No em-dashes in anything I'll post or send** (posts, emails, replies, flyers). They read as "an AI wrote this".
 - Customer and vendor replies are short, warm and sound like me.
-- [FILL IN: your own writing rules, or delete this line.]
 
 ### Daily Notes
 
